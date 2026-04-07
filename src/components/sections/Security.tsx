@@ -4,12 +4,12 @@ import { motion } from "framer-motion";
 import { Database } from "lucide-react";
 
 const badges = [
-  { title: "SOC2 Type II", desc: "Certified compliant", num: "01" },
+  { title: "SOC 2", desc: "Audit in progress", num: "01" },
   { title: "OAuth2 + JWT", desc: "Enterprise SSO", num: "02" },
   { title: "Row-Level Security", desc: "PostgreSQL RLS", num: "03" },
   { title: "AES-256", desc: "Encryption at rest", num: "04" },
   { title: "Tenant Isolation", desc: "Zero bleed", num: "05" },
-  { title: "AWS Multi-AZ", desc: "99.99% SLA", num: "06" },
+  { title: "AWS Multi-AZ", desc: "Cloud infrastructure", num: "06" },
 ];
 
 export default function Security() {
